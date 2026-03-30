@@ -95,7 +95,7 @@ A large project including rest and task EEG data across a large adult cohort (n=
 
 [Home Page](https://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/index.html) -
 [Data Portal](https://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/sharing_neuro.html#direct-downloads) -
-[Paper](https://dx.doi.org/10.1038/sdata.2017.181)
+[Paper](https://doi.org/10.1038/sdata.2017.181)
 
 #### MIPDB - Multimodal Resource for Studying Information Processing in the Developing Brain
 
@@ -323,7 +323,7 @@ The following are datasets collected with research EEG systems:
 - EEG recordings with concurrent EMG while doing everyday tasks (n=27):
 [Data](http://researchdata.gla.ac.uk/676/)
 - Multi-modal (EEG, EMG, EOG) recordings during movement tasks (n=25):
-[Data](http://dx.doi.org/10.5524/100788) -
+[Data](http://doi.org/10.5524/100788) -
 [Paper](https://doi.org/10.1093/gigascience/giaa098)
 - EEG BCI recordings during mental imagery, across sessions & interaction paradigms (n=13):
 [Data](https://doi.org/10.6084/m9.figshare.c.3917698.v1) -
@@ -348,7 +348,7 @@ The following are datasets collected with research EEG systems:
 [Data](https://openneuro.org/datasets/ds003517/versions/1.1.0) -
 [Paper](https://doi.org/10.1016/j.neuroimage.2016.02.075)
 - An EEG/BCI dataset across multiple paradigms and recording sessions (n=54):
-[Data](http://dx.doi.org/10.5524/100542) -
+[Data](http://doi.org/10.5524/100542) -
 [Paper](https://doi.org/10.1093/gigascience/giz002)
 - A large EEG dataset with a simple gambling task (n=500):
 [Data](https://osf.io/65x4v/) -
@@ -427,6 +427,26 @@ The following are datasets collected with research EEG systems:
 - Multimodal dataset of MRI and EEG data (n=20):
 [Data](https://doi.org/10.17632/crhybxpdy6.2) -
 [Paper](https://doi.org/10.1016/j.dib.2023.109661)
+- EEG data on aesthetic & creative judgments of poetry (n=51):
+[Data1](https://doi.org/10.18112/openneuro.ds006648.v1.0.0) -
+[Data2](https://doi.org/10.18112/openneuro.ds006647.v1.0.1) -
+[Paper](https://doi.org/10.1038/s41597-025-06189-w)
+- FOODEEG: dataset of EEG responses to food images (n=117):
+[Data](https://doi.org/10.18112/openneuro.ds006832.v1.0.0) -
+[Paper](https://doi.org/10.1101/2025.11.07.687287)
+- A simultaneous EEG/fMRI with cognitive tasks & experience sampling (n=24):
+[Data](https://openneuro.org/datasets/ds007216) -
+[Paper](https://www.biorxiv.org/content/10.64898/2026.02.04.703882v1)
+- Neonatal sleep EEG data (n=118):
+[Data](https://doi.org/10.17605/OSF.IO/ANXFS) -
+[Paper1](https://doi.org/10.1093/sleep/zsy096)
+[Paper2](https://doi.org/10.1016/j.earlhumdev.2019.07.007)
+- Neonatal somatosensory event-related potentials to face, hand and foot stimulation (n=7):
+[Data](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0207145#sec020) -
+[Paper](https://doi.org/10.1371/journal.pone.0207145)
+- EEG, behavioural and physiological recordings following a painful procedure in human neonates (n=112):
+[Data](https://doi.org/10.5255/UKDA-SN-853204) -
+[Paper](https://doi.org/10.1038/sdata.2018.248)
 
 ### Individual EEG Datasets - Research Tasks (Consumer Systems)
 
@@ -462,6 +482,9 @@ The following are available EEG datasets collected in the context of clinical re
 - A dataset of resting state EEG of cognitive decline and Alzheimer's (n=79) and controls (n=129):
 [Data](https://data.mendeley.com/datasets/wttpypkctg/2) -
 [Paper](https://doi.org/10.1371/journal.pone.0244180)
+- Neonate EEG & ECG recordings with and without eye shields (n=18):
+[Data](https://doi.org/10.17605/OSF.IO/TVPJF) -
+[Paper](https://doi.org/10.1016/j.earlhumdev.2026.106523)
 
 ### Other lists of EEG Data
 
@@ -623,6 +646,10 @@ The following are openly available datasets that contain seizures and/or are ann
 - Annotated interictal discharges during sleep in iEEG recordings (n=25):
 [Data](https://figshare.com/articles/dataset/_b_Annotated_b_b_interictal_epileptiform_discharges_in_b_b_intracranial_EEG_iEEG_sleep_data_b_/26131978?file=51412736) -
 [Paper](https://doi.org/10.1038/s41597-024-04187-y)
+- Simultaneous subthalamic DBS-LFP & cortical MEG on & off dopaminergic medication (n=8):
+[Data](https://figshare.com/articles/dataset/Sumultaneous_subthalamic_local_field_potentials_and_MEG-derived_cortical_activity_in_Parkinson_s_patients_ON_and_OFF_dopaminergic_medication/31254136) -
+[Paper1](https://doi.org/10.1093/brain/awq332) -
+[Paper2](https://doi.org/10.1523/JNEUROSCI.0767-12.2012)
 
 ### Human Single Neuron Data
 
