@@ -11,6 +11,7 @@ Open resources for learning and using the Python programming language.
 - [Overview](#overview)
 - [Standard Python](#standard-python)
 - [Scientific Python](#scientific-python)
+- [Psych & Neuro Resources](#psychology-and-neuroscience-related-resources)
 - [Exercises](#exercises)
 - [Topics](#topics)
 
@@ -99,6 +100,13 @@ Intermediate Python is a collection of materials for learning intermediate-level
 [Homepage](https://book.pythontips.com/en/latest/) -
 [Github](https://github.com/yasoob/intermediatePython)
 
+### Hands-on Introductory Python Course
+
+A short, free introduction to the Python programming language.
+
+[Homepage](https://fabridamicelli.com/python-course/) - 
+[Github](https://github.com/fabridamicelli/python-course)
+
 ## Scientific Python
 
 'Scientific Python' refers to the tools and communities in Python that focus on numerical, scientific & data applications. 
@@ -175,6 +183,18 @@ This online textbook covers data science work in Python, using real-world datase
 
 [HomePage](https://valdanchev.github.io/reproducible-data-science-python/intro.html) - 
 [Github](https://github.com/valdanchev/reproducible-data-science-python)
+
+### Data Science iPython Notebooks
+
+This resource has a collection of notebooks for data science and machine learning in Python.
+
+[Github](https://github.com/donnemartin/data-science-ipython-notebooks)
+
+## Psychology and Neuroscience Related Resources
+
+The following are courses and materials specific to psychology and neuroscience:
+- [Programming for Psychologists Course](https://github.com/Naubody/programming_for_psychologists/)
+- [Scientific Computing for Cognitive Neuroscience](https://mrgreene09.github.io/Scientific_Computing_Cognitive_Neuroscience_Textbook/)
 
 ## Exercises
 

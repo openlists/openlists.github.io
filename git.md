@@ -40,6 +40,9 @@ The following are resources that provide tutorials for learning git and/or Githu
 - Software Carpentry have a [introductory tutorial](http://swcarpentry.github.io/git-novice/) for getting started with git
 - This [tutorial video](https://www.youtube.com/watch?v=6OkOmPqumWo) steps through a hands-on tutorial for using Github for researchers
 - The [PSModels git tutorial](https://pslmodels.github.io/Git-Tutorial/) is a comprehensive online textbook introducing git & Github
+- [The Ultimate Git & GitHub Tutorial](https://github.com/livelyfun/Git-Github_Tutorial) by livelyfun — a practical beginner-to-advanced roadmap covering architecture, branching, merging, rebasing, recovery with reflog/bisect, and a high-density command cheat sheet with emergency triage guide
+
+- [The Build Log Git guides](https://github.com/Georgefifth/journey/blob/master/guides/README.md) by George Fifth cover first commits, branching, merge conflicts, and practice exercises in 21 free guides
 
 ## Tips and Tricks
 
@@ -48,6 +51,7 @@ Useful tips, tricks, and cheat-sheets for git include:
 - [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf), from Github
 - [Git Tips](https://github.com/git-tips/tips), from Github
 - [Git cheat sheet](https://neuroplausible.com/github), from Olivia Guest
+- [Git Commands](https://gitcommands.si/), a searchable reference of 233 Git commands explained in plain English, with a printable cheat sheet
 - [Git Flight Rules](https://github.com/k88hudson/git-flight-rules), or how to do specific tasks, and how to fix things
 - A [list of special files](https://github.com/kmindi/special-files-in-repository-root) available and used on Github
 

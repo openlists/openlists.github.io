@@ -10,7 +10,7 @@ Open resources for learning and working with digital signal processing (DSP).
 
 - [Online Materials](#online-materials)
 - [Online Videos](#online-videos)
-- [Online Courses](#online-courses)
+- [Neuroscience Related Resources](#neuroscience-related-resources)
 - [Individual Topics](#individual-topics)
 
 ## Online Materials
@@ -84,15 +84,29 @@ The following are some recorded lecture series on DSP:
 - The [ECSE4530](https://www.youtube.com/watch?v=hVOA8VtKLgk&list=PLuh62Q4Sv7BUSzx5Jr8Wrxxn-U10qG1et) course, by Professor Rich Radke
 - The [IIT DSP](https://www.youtube.com/watch?v=6dFnpz_AEyA&list=PL9567DFCA3A66F299) course, by Professor SC Dutta Roy
 
-## Online Courses
+## Neuroscience Related Resources
 
-The following are openly available online courses and course materials on the topic of DSP.
+The following are openly available courses and materials on the topic of DSP within the context of neuroscience.
 
 ### Neural Signal Processing
 
 An introductory course on DSP for neural signal processing, with materials in Python.
 
 [Github](https://github.com/rdgao/COGS118C)
+
+### Prerau Lab Tutorials
+
+The [Prerau Lab](https://prerau.bwh.harvard.edu/) develops and hosts tutorials related to analyzing neural data.
+
+[Homepage](https://prerau.bwh.harvard.edu/tutorials/)
+
+### Neuromatch
+
+[Neuromatch](https://neuromatch.io/) is a training course for developing technical skills related to neuroscience.
+
+- [Homepage](https://compneuro.neuromatch.io/tutorials/intro.html)
+- [Signal Processing section](https://compneuro.neuromatch.io/tutorials/W2D2_SignalProcessing/chapter_title.html)
+- [Github (source)](https://github.com/NeuromatchAcademy/course-content)
 
 ## Individual Topics
 

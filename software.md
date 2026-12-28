@@ -207,11 +207,11 @@ The following are standalone tools, independent of general software platforms, f
 [Github](https://github.com/neurodsp-tools/neurodsp) -
 [Paper](https://doi.org/10.21105/joss.01272)
 
-### SpecParam (formerly 'fooof')
+### specparam (formerly 'fooof')
 
 ![Language](https://img.shields.io/badge/Language-Python-blue.svg)
 
-`SpecParam` (formerly called `fooof`) is a package for parameterizing neural power spectra.
+`specparam` (formerly called `fooof`) is a package for parameterizing neural power spectra.
 
 [Homepage](https://fooof-tools.github.io/) -
 [Github](https://github.com/fooof-tools/fooof) -
@@ -229,10 +229,21 @@ The following are standalone tools, independent of general software platforms, f
 
 ### pynapple
 
+![Language](https://img.shields.io/badge/Language-Python-blue.svg)
+
 Pynapple (Python Neural Analysis Package) is a lightweight, general purpose library for analyzing neurophysiological data, that includes some utilities for working with field data.
 
 [Homepage](https://peyrachelab.github.io/pynapple/) -
 [Github](https://github.com/PeyracheLab/pynapple)
+
+### SAILS
+
+![Language](https://img.shields.io/badge/Language-Python-blue.svg)
+
+The Spectral Analysis in Linear Systems (SAILS) module is a Python module for modelling frequency domain power and connectivity in time-series and networks.
+
+[Homepage](https://sails.readthedocs.io/) - 
+[Gitlab](https://gitlab.com/sails-dev/sails)
 
 ### IRASA
 
@@ -391,6 +402,15 @@ Xenon is an interactive platform for analyzing LFP activity from multi-electrode
 [Github](https://github.com/jkosciessa/eBOSC) -
 [Paper](http://doi.org/10.1016/j.neuroimage.2019.116331)
 
+### fBOSC - fooof + BOSC
+
+![Language](https://img.shields.io/badge/Language-Matlab-orange.svg)
+
+`fBOSC` is a tool that combines the BOSC oscillation detection with fooof spectral fits.
+
+[Github](https://github.com/neurofractal/fBOSC) - 
+[Paper](http://doi.org/10.1111/ejn.15829)
+
 ### BEST - Brain Electrophysiological recording & STimulation
 
 ![Language](https://img.shields.io/badge/Language-Matlab-orange.svg)
@@ -521,6 +541,33 @@ The `MVGC` toolbox is designed to run Granger-causal analysis on multivariate ti
 
 [Github](https://github.com/fastlib/fCWT) -
 [Paper](https://doi.org/10.1038/s43588-021-00183-z)
+
+### EDFCore
+
+![Language](https://img.shields.io/badge/Language-javascript-yellow.svg)
+
+`edfcore` is typeScript EDF/BDF reader for electrophysiology data.
+
+[Home Page](https://edfcore.vercel.app/) - 
+[Github](https://github.com/tayal-sarthak/edfcore)
+
+### LAVI: Lagged-Angle Vector Index
+
+![Language](https://img.shields.io/badge/Language-Python-blue.svg)
+![Language](https://img.shields.io/badge/Language-Matlab-orange.svg)
+
+`LAVI` is a tool for estimating the rhythmicity of a spectrum based on the lagged-angle vector index.
+
+[Github](https://github.com/laaanchic/LAVI) - 
+[Paper](https://doi.org/10.1038/s41467-026-73553-8)
+
+### pymultifracs
+
+![Language](https://img.shields.io/badge/Language-Python-blue.svg)
+
+Wavelet based multifractal analysis of 1D signals. 
+
+[Github](https://github.com/neurospin/pymultifracs)
 
 ## Plugins
 
